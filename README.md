@@ -72,4 +72,3 @@ Altere a senha após o primeiro acesso em um ambiente real.
 - Para registrar venda, o produto precisa possuir registro na tabela `estoque`.
 - O ID do cliente na venda é opcional; quando informado, deve existir.
 - Os formulários CRUD usam campos de texto genéricos: datas devem ser informadas como `AAAA-MM-DD`, valores decimais com ponto ou vírgula e campos numéricos com números válidos.
-- O projeto é uma base funcional para demonstração acadêmica. Antes da entrega, compile e teste no computador que será usado na apresentação, ajuste a conexão MySQL, complete os nomes dos integrantes e publique no GitHub.
